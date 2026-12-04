@@ -14,45 +14,72 @@
     </script>
 
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
-            background: #08091c;
+            background:
+                radial-gradient(circle at top, #242044, #08091c 65%);
             color: #e5d6ff;
             margin: 0;
-            padding: 25px;
+            min-height: 100vh;
+            padding: 35px 15px;
             font-family: monospace;
         }
 
         h1 {
             text-align: center;
             color: #e7a9ef;
-            text-shadow: 0 0 12px #d879ff;
+            text-shadow: 0 0 12px #d879ff,
+                         0 0 25px #a65cff;
+            letter-spacing: 2px;
+            font-size: clamp(20px, 4vw, 32px);
         }
 
         .subtitle {
             text-align: center;
             color: #9adfff;
+            margin-bottom: 35px;
         }
 
         py-terminal {
             display: block;
-            max-width: 850px;
-            margin: 35px auto;
+            width: 100%;
+            max-width: 900px;
+            min-height: 400px;
+            margin: 25px auto;
             border: 1px solid #a98bff;
             border-radius: 14px;
-            box-shadow: 0 0 25px #6945a9;
+            box-shadow: 0 0 25px #6945a9,
+                        0 0 55px #43266b;
             overflow: hidden;
+        }
+
+        footer {
+            text-align: center;
+            color: #a99acb;
+            margin-top: 30px;
+            font-size: 12px;
         }
     </style>
 </head>
 
 <body>
     <h1>✦ MIMI'S MAGICAL BIRTHDAY ✦</h1>
-    <p class="subtitle">A little universe made just for you ♡</p>
+
+    <p class="subtitle">
+        A little universe made just for you ♡
+    </p>
 
     <script type="py"
             src="./mimi_birthday.py"
             terminal
             worker>
     </script>
+
+    <footer>
+        Made with love, just for Mimi ♡
+    </footer>
 </body>
 </html>
